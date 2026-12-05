@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Nunito", "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+}
+
+@keyframes fly {
+  from {
+    left: 100%;
+  }
+  to {
+    left: -40%;
+  }
+}
+.fly-card {
+  left: 100%;
+  animation-name: fly;
+  animation-timing-function: linear;
+  animation-fill-mode: both;
+}
+
+@keyframes shrink {
+  from {
+    width: 100%;
+  }
+  to {
+    width: 0%;
+  }
+}
+.study-bar {
+  animation-name: shrink;
+  animation-timing-function: linear;
+  animation-fill-mode: forwards;
+}
+
+@keyframes floaty {
+  0%,
+  100% {
+    transform: translateY(0) rotate(-3deg);
+  }
+  50% {
+    transform: translateY(-14px) rotate(3deg);
+  }
+}
+.floaty {
+  animation: floaty 4s ease-in-out infinite;
+}
+.floaty-2 {
+  animation: floaty 5s ease-in-out infinite 0.8s;
+}
+.floaty-3 {
+  animation: floaty 6s ease-in-out infinite 1.6s;
+}
+
+.btn-primary {
+  display: inline-block;
+  border-radius: 9999px;
+  background-image: linear-gradient(to right, #4f46e5, #7c3aed);
+  padding: 0.75rem 1.75rem;
+  font-weight: 800;
+  color: white;
+  box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
+  transition: transform 0.15s;
+}
+.btn-primary:hover {
+  transform: translateY(-2px) scale(1.02);
+}
+.btn-accent {
+  display: inline-block;
+  border-radius: 9999px;
+  background: #fbbf24;
+  padding: 0.75rem 1.75rem;
+  font-weight: 800;
+  color: #451a03;
+  box-shadow: 0 8px 20px rgba(251, 191, 36, 0.35);
+  transition: transform 0.15s;
+}
+.btn-accent:hover {
+  transform: translateY(-2px) scale(1.02);
+}
